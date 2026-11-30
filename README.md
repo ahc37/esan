@@ -1,1 +1,1 @@
-Puedes aceder
+Puedes acceder libremente
